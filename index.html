@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My portfolio</title>
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="mediaqueries.css"/>
+
+  <!-- Devicons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+
+  <!-- Swiper CSS (only in head) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+<script src="script.js"></script> 
+
+<nav id="desktop-nav">
+    <div class="logo">Prateek Mishra</div>
+    <div>
+        <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    </div>
+</nav>
+<nav id="hamburger-nav">
+    <div class="logo">Prateek Mishra</div>
+    <div class="hamburger-menu">
+        <div class="hamburger-icon" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+        </div>
+ <div class="menu-links">
+      <li><a href="#about" onclick="toggleMenu()">About</a></li>
+      <li><a href="#skills" onclick="toggleMenu()">Skills</a></li>
+      <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
+      <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
+      <li><a href="#certificates" onclick="toggleMenu()">Certificates</a></li>
+      <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
+    </div>    
+    </div>
+</nav>
+<section id="profile">
+    <div class="section__pic-container">
+        <img src="assets/prateekProfilePic.png" alt="Prateek profile pic" class="prateekprofilepic">
+    </div>
+    <div class="section__text">
+        <p class="section__text__p1">Hello,I'm</p>
+        <h class="title">Prateek Mishra</h>
+        <p class="section__text__p2">Java Full Stack Developer</p>
+        <div class="btn-container">
+            <button class="btn btn-color-2" onclick="window.open('./assets/Prateekresume.pdf')">Download Cv</button>
+            <button class="btn btn-color-1" onclick="location.href='./#contact'">Contact Info</button>
+        </div>
+        <div id="socials-container">
+            <img src="assets/linkedin.png" alt="My linkedin profile" class="icon" onclick="location.href ='https://www.linkedin.com/in/prateek-mishra-990039242'"/>
+            <img src="assets/github.png" alt="My Github profile" class="icon" onclick="location.href ='https://github.com/PrateekMishraGithub'"/>
+        </div>
+    </div>  
+      <a class="arrow" href="#about" aria-label="Go to About">
+    <img src="./assets/arrow.png" alt="Go to About" />
+  </a>
+</section>
+
+<section id="about">
+    <p class="section__text__p1">Get To Know More</p>
+    <h1 class="title">About Me</h1>
+    <div class="section-container">
+      <div class="section__pic-container">
+        <img src="./assets/PrateekPhotoPune.jpg" alt="Profile picture" class="about-pic"/>
+      </div>
+      <div class="about-details-container">
+        <div class="about-containers">
+      </div>
+
+        </div>
+        <div class="text-container">
+          <p>
+           I’m Prateek Mishra, a Computer Science graduate with ranked among the top 4 in my college. Over the years, I’ve built strong expertise in Java, Spring Boot, SQL, and React.js, developing projects that range from ERP systems to AI-powered applications.
+
+            My strength lies in being consistent and detail-oriented — whether it’s designing scalable backend systems, creating interactive frontends, or applying AI techniques to solve real-world problems. I believe in writing clean, efficient code and following best practices that make software reliable and user-friendly.
+
+            Passionate about continuous learning, I enjoy working on challenging projects that push my limits and allow me to combine full stack development with AI to create meaningful, impactful solutions.
+
+             <br>
+            ✨ For me, success has never been about starting ahead, but about moving forward with consistency. With skills as my foundation and passion as my drive, I believe that growth is a journey — and I’m committed to making each step count.
+          </p>
+        </div>
+      </div>
+        <a class="arrow" href="#skills" aria-label="Go to Skills">
+    <img src="./assets/arrow.png" alt="Go to Skills" />
+  </a>
+</section>
+
+    <!-- skills section -->
+  <section id="skills">
+  <p class="section__text__p1">Explore My</p>
+  <h1 class="title">Skills</h1>
+
+  <div class="skills-container">
+
+    <div class="skill-card">
+      <i class="devicon-java-plain colored skill-icon"></i>
+      <h3>Java</h3>
+      <p>Core Java, OOPs, Collections, Java 8</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="devicon-spring-plain colored skill-icon"></i>
+      <h3>Spring Boot</h3>
+      <p>REST APIs, JPA, Hibernate</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="devicon-react-original colored skill-icon"></i>
+      <h3>React.js</h3>
+      <p>Hooks, Redux, Component-based UI</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="devicon-mysql-plain colored skill-icon"></i>
+      <h3>SQL & MySQL</h3>
+      <p>Database Design, Queries, Optimization</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="devicon-javascript-plain colored skill-icon"></i>
+      <h3>JavaScript</h3>
+      <p>ES6+, DOM, Async Programming</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="devicon-html5-plain colored skill-icon"></i>
+      <h3>HTML5 & CSS3</h3>
+      <p>Responsive Design, Flexbox, Bootstrap</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="devicon-python-plain colored skill-icon"></i>
+      <h3>AI / Machine Learning</h3>
+      <p>Supervised, NLP, Deep Learning</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="devicon-git-plain colored skill-icon"></i>
+      <h3>Tools</h3>
+      <p>Git, GitHub, VS Code, IntelliJ IDEA</p>
+    </div>
+
+    <div class="skill-card">
+      <i class="devicon-docker-plain colored skill-icon"></i>
+      <h3>Docker</h3>
+      <p>Containerization, Deployment, CI/CD Basics</p>
+    </div>
+</div>
+ <a class="arrow" href="#experience" aria-label="Go to Experience">
+    <img src="./assets/arrow.png" alt="Go to Experience" />
+  </a>
+</section>
+
+
+<section id="experience">
+  <p class="section__text__p1">Explore My</p>
+  <h1 class="title">Experience</h1>
+
+  <div class="experience-details-container">
+
+    <div class="experience-card">
+      <h2>AI Intern – Infosys Springboard</h2>
+      <p class="duration">Oct 2024 – Dec 2024</p>
+      <ul>
+        <li>Developed an <strong>AI-powered Fraud Detection System</strong>, achieving 99%+ accuracy using Random Forest, XGBoost, and SVM.</li>
+        <li>Applied <strong>SMOTE, feature selection, and ROC-AUC</strong> to optimize model performance.</li>
+        <li>Worked in an <strong>Agile environment</strong>, delivering reports, documentation, and presentations on time.</li>
+      </ul>
+    </div>
+    <div class="experience-card">
+      <h2>Java Full Stack Development</h2>
+      <p class="duration">Academic & Personal Projects</p>
+      <ul>
+        <li>Built an <strong>ERP Management System</strong> with Java, Spring Boot, REST APIs, JPA, and SQL.</li>
+        <li>Developed a <strong>Myntra Clone</strong> using React.js and Redux with real-time API integration and responsive UI.</li>
+      </ul>
+    </div>
+
+  </div>
+    <a class="arrow" href="#projects" aria-label="Go to Projects">
+    <img src="./assets/arrow.png" alt="Go to Projects" />
+  </a>
+</section>
+
+
+
+<!-- ===== Projects (Swiper slides) ===== -->
+  <section id="projects">
+  <p class="section__text__p1">Showcasing My Work</p>
+  <h1 class="title">Projects</h1>
+
+  <div class="swiper mySwiper">
+    <div class="swiper-wrapper">
+
+      <div class="swiper-slide">
+        <div class="project-card">
+          <div class="project-video">
+            <video controls preload="none" poster="./assets/erp-poster.png">
+              <source src="./assets/prateek-erp video.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="project-info">
+            <h2>ERP Management System</h2>
+            <p>
+              A full-stack ERP system for managing inventory, orders, and finance.
+              Built with <strong>Java, Spring Boot, REST API, JDBC, JPA, SQL, H2 Database, HTML</strong>.
+              Designed with Controller-Service-Repository architecture and CRUD operations.
+            </p>
+            <div class="tech-tags">
+              <span>Java</span><span>Spring Boot</span><span>REST API</span>
+              <span>JDBC</span><span>JPA</span><span>SQL</span><span>HTML</span>
+            </div>
+            <div class="project-buttons">
+              <button class="btn btn-color-2" onclick="window.open('https://github.com/PrateekMishraGithub/erp-system')">GitHub</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="swiper-slide">
+        <div class="project-card">
+          <div class="project-video">
+            <video controls preload="none" poster="./assets/myntra-poster.png">
+              <source src="./assets/Myntra.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="project-info">
+            <h2>Myntra Clone</h2>
+            <p>
+              A fully responsive e-commerce web app inspired by Myntra.
+              Built with <strong>React.js and Redux</strong> for dynamic state management, real-time product API integration and cart functionality.
+            </p>
+            <div class="tech-tags">
+              <span>React.js</span><span>Redux</span><span>API Integration</span><span>Flexbox</span>
+            </div>
+            <div class="project-buttons">
+              <button class="btn btn-color-2" onclick="window.open('https://github.com/PrateekMishraGithub/React-Myntra-Clone')">GitHub</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+     
+      <div class="swiper-slide">
+        <div class="project-card">
+          <div class="project-video">
+            <video controls preload="none" poster="./assets/jarvis-poster.png">
+              <source src="./assets/JARVIS - Virtual Assistant -.mp4" type="video/mp4">
+            </video>
+          </div>
+          <div class="project-info">
+            <h2>Jarvis AI Chatbot</h2>
+            <p>
+              A voice-enabled AI chatbot powered by NLP. Handles real-time queries, voice commands and integrates APIs (weather, news, Q&A).
+            </p>
+            <div class="tech-tags">
+              <span>Python</span><span>NLP</span><span>Speech Recognition</span><span>APIs</span>
+            </div>
+            <div class="project-buttons">
+              <button class="btn btn-color-2" onclick="window.open('https://github.com/PrateekMishraGithub')">GitHub</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+
+    <div class="swiper-pagination"></div>
+    <div class="swiper-button-prev"></div>
+    <div class="swiper-button-next"></div>
+  </div>
+    <a class="arrow" href="#certificates" aria-label="Go to Certificate">
+    <img src="./assets/arrow.png" alt="Go to Certificate" />
+  </a>
+</section>
+
+<img src="./assets/arrow.png" alt="Arrow" class="icon arrow" onclick="location.href='#certificates'"/>
+<section id="certificates">
+  <p class="section__text__p1">Enhance My Credentials</p>
+  <h1 class="title">Certificates & Achievements</h1>
+
+  <div class="certificates-container">
+    
+    <!-- Card 1 -->
+    <div class="certificate-card">
+      <img src="./assets/Artificial Intelligence Primer Certification-1.png" alt="AI & Tech Certificate" class="certificate-img">
+      <h3>AI & Technology Foundation</h3>
+      <p>Infosys – Deep Learning, NLP, Data Science</p>
+      <button class="btn btn-color-2" onclick="window.open('./assets/Artificial Intelligence Primer Certification.pdf')">View</button>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="certificate-card">
+      <img src="./assets/React-redux-certificate.png" alt="React & Redux Certificate" class="certificate-img">
+      <h3>React & Redux Certification</h3>
+      <p>Building scalable front-end applications</p>
+      <button class="btn btn-color-2" onclick="window.open('./assets/React-redux-certificate.png')">View</button>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="certificate-card">
+      <img src="./assets/sql_basic certificate-1.png" alt="HackerRank Certificate" class="certificate-img">
+      <h3>HackerRank Certifications</h3>
+      <p>SQL & CSS</p>
+      <button class="btn btn-color-2" onclick="window.open('./assets/sql_basic certificate-1.png')">View</button>
+    </div>
+
+    <!-- Card 4 -->
+    <div class="certificate-card">
+      <img src="./assets/Prateek Mishra_Go for Gold-iAspire certificate-1.png" alt="Accenture Gold Winner" class="certificate-img">
+      <h3>Gold Winner</h3>
+      <p>Accenture Go for Gold Challenge</p>
+      <button class="btn btn-color-2" onclick="window.open('./assets/Prateek Mishra_Go for Gold-iAspire certificate-1.png')">View</button>
+    </div>
+
+    <!-- Card 5 -->
+    <div class="certificate-card">
+      <img src="./assets/Infosys-internship-certificate-1.png" alt="AI Intern Certificate" class="certificate-img">
+      <h3>AI Intern</h3>
+      <p>Infosys Springboard</p>
+      <button class="btn btn-color-2" onclick="window.open('https://github.com/PrateekMishraGithub/Fraud-Detection-System')">View Project</button>
+    </div>
+
+    <!-- Card 6 -->
+    <div class="certificate-card">
+      <img src="./assets/fullstack-intership-certificate-1.png" alt="Full Stack Intern Certificate" class="certificate-img">
+      <h3>Full Stack Intern</h3>
+      <p>Academic & Personal Projects</p>
+      <button class="btn btn-color-2" onclick="window.open('https://github.com/PrateekMishraGithub')">View Projects</button>
+    </div>
+
+  </div>
+    <a class="arrow" href="#contact" aria-label="Go to contact">
+    <img src="./assets/arrow.png" alt="Go to contact" />
+  </a>
+</section>
+
+<img src="./assets/arrow.png" alt="Arrow" class="icon arrow" onclick="location.href='#contact'"/>
+<section id="contact">
+  <p class="section__text__p1">Get In Touch</p>
+  <h1 class="title">Contact Me</h1>
+  <div class="contact-info-upper-container">
+    <div class="contact-info-container">
+  <img src="./assets/email.png" alt="Email png" class="icon contact-icon email-icon "/>
+      <p><a href="mailto:mishraprateek308@gmail.com">mishraprateek308@gmail.com</a></p>
+    </div>
+    <div class="contact-info-container">
+      <img src="./assets/linkedin.png" alt="linkedin" class="icon contact-icon"/>
+      <p><a href="https://www.linkedin.com/in/prateek-mishra-990039242">linkedin</a></p>
+    </div>
+  </div>
+</section> 
+<footer>
+  <nav>
+    <div class="new-links-container">
+      <ul class="nav-links">
+        <li><a href="#profile">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certificates">Certificates</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+  <p>Copyright &#169; 2025 Prateek Mishra. All Right Reserved</p>
+</footer>   
+
+<!-- Put Swiper JS here (before your script.js) -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+<!-- Your custom JS (contains toggleMenu + Swiper init) -->
+<script src="script.js"></script>
+</body>
+</html>
